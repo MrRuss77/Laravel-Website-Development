@@ -11,6 +11,6 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // No records are seeded in Phase 1.
+        $this->call(AdminUserSeeder::class);
     }
 }

@@ -34,7 +34,7 @@ class DatabaseStructureTest extends TestCase
         $profile = $user->donorProfile()->create($this->profile)->fresh();
         $request = $user->bloodRequests()->create($this->request)->fresh();
 
-        $this->assertSame(UserRole::Requester, $user->role);
+        $this->assertSame(UserRole::Seeker, $user->role);
         $this->assertTrue($profile->availability);
         $this->assertSame(1, $request->units_required);
         $this->assertSame(Urgency::Normal, $request->urgency);
